@@ -1,0 +1,266 @@
+.container{
+	padding: 0px 170px;
+}
+nav{
+	display: flex;
+	justify-content:space-between ;
+	align-items: center;
+}
+ul>li{
+	display: inline-block;
+	margin: 0px 35px;
+	list-style: none;
+}
+ul>li>a{
+	text-decoration: none;
+	color:#6C87AE;
+	font-size: 17px;
+}
+nav>button{
+	border: none;
+	border-radius: 25px;
+	padding: 15px 30px;
+	background-color: rgb(56, 149, 255);
+	font-size: 17px;
+	color: white;
+	font-weight: 600;
+}
+.partner>img{
+	margin-top: 130px;
+}
+/* ======== */
+.partner{
+	background-color: #E2EDFF;
+	padding: 30px 0px;
+}
+.Partner>h1{
+	text-align: center;
+	margin: 25px 0px;
+}
+.partner-img{
+	display: flex;
+	justify-content: space-between;
+}
+/* ======= */
+#Daftar_Layanan{
+	margin-top: 50px;
+}
+.Daftar_Layanan{
+	margin: 0px 220px;
+}
+.Daftar_text{
+	display: flex;
+	justify-content: space-between;
+}
+.Daftar_text>h2{
+	font-size: 35px;
+}
+.Daftar_text>p{
+	color: #6C87AE;
+}
+.Daftar_cards{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin: 50px  0px;
+}
+.Daftar_card{
+	text-align: center;
+	width: 290px;
+	padding: 20px 10px;
+	border-radius: 25px;
+	box-shadow: 0px 17px 17px 17px rgb(211, 210, 210);
+}
+.Daftar_card>p{
+	color: #6C87AE;
+}
+.Daftar_card>button{
+	width: 100%;
+	border: none;
+	padding: 10px;
+	border-radius: 25px;
+	background-color: #0d8ffa;
+	font-size: 17px;
+	color: white;
+	font-weight: 600;
+}
+/* ======== */
+.Pelayanan{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin: 170px 150px;
+}
+.Pelayanan_text{
+	margin-top: -100px;
+}
+.Pelayanan_text>h4{
+	font-size: 35px;
+}
+.Pelayanan_text>p{
+	color: #6C87AE;
+	font-size: 17px;
+	margin: 30px 0px;
+}
+.Pelayanan_text>button{
+	border: none;
+	padding: 15px 30px;
+	border-radius: 25px;
+	font-size: 17px;
+	font-weight: 600;
+	background-color: #0d8ffa;
+	color: white;
+}
+/* ======== */
+.Fasilitas{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin: 170px 150px;
+}
+.Fasilitas_text>h4{
+	font-size: 35px;
+}
+.Fasilitas_text>p{
+	color: #6C87AE;
+	font-size: 17px;
+	margin: 30px 0px;
+}.Fasilitas_text>button{
+	border: none;
+	padding: 15px 30px;
+	border-radius: 25px;
+	font-size: 17px;
+	font-weight: 600;
+	background-color: #0d8ffa;
+	color: white;
+}
+/* ======= */
+.Reservasi{
+	padding: 50px 100px;
+	text-align: center;
+	background-color: rgb(12, 117, 238);
+	border-radius: 30px;
+	margin-bottom: 70px;
+}
+.Reservasi>h4{
+	font-size: 35px;
+	margin-bottom: 20px;
+	color: white;
+}
+.Reservasi>p{
+	color: #FFFFFF;
+	font-size: 17px;
+	margin-bottom: 30px;
+}
+.Reservasi_button{
+	width: 370px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin: 0px auto;
+}
+.Reservasi_button>a{
+	text-decoration: none;
+	color: #FFFFFF;
+	border: 2px solid white;
+	padding: 15px 20px;
+	border-radius: 25px;
+}
+.Reservasi_button>button{
+	border: none;
+	padding: 15px 45px ;
+	border-radius: 25px;
+	font-size: 17px;
+}
+/* ======= */
+.Testimonial{
+	margin: 50px 0px;
+}
+.Testimonial_card>p{
+	font-size: 20px;
+}
+.Testimonial_text{
+	text-align: center;
+}
+.Testimonial_text>h4{
+	font-size: 45px;
+	margin: 20px;
+}
+.Testimonial_text>p{
+	color: #6C87AE;
+	font-size: 20px;
+}
+.Testimonial_card{
+	box-shadow: 0px 10px 10px 10px rgb(204, 203, 203);
+	border-radius: 25px;
+	padding: 20px 30px
+}
+.Testimonial_cards{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 30px 150px;
+	margin-top: 50px;
+}
+.img{
+	width: 350px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.text>h5{
+	font-size: 20px;
+	margin: 10px 0px;
+}
+.text>p{
+	font-size: 20px;
+	margin: 0px;
+}
+/* ======= */
+footer{
+	background-color: #0A0E31;
+}
+.footer{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 30px 0px;
+}
+.footer_right>h5{
+	font-size: 30px;
+	margin: 15px 0px;
+	color: #FFFFFF;
+}
+.footer_right>p{
+	color: #FFFFFF;
+}
+.footer_left{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: #FFFFFF;
+}
+.footer_right>p{
+	font-size: 25px;
+}
+.left_box{
+	margin: 0px 70px;
+}
+.left_box>h5{
+	font-size: 25px ;
+	margin: 15px 0px ;
+}
+.left_box3{
+	margin-top: -30px;
+}
+.left_box3>h6 {
+	font-size: 25px;
+	margin: 15px 0px;
+}
+
+.left_box>p{
+	font-size: 20px;
+}
+.left_box3>p{
+	font-size: 20px;
+}
